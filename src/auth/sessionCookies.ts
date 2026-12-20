@@ -11,6 +11,8 @@ type CookieSession = {
 	expires_at: string;
 };
 
+// TODO: reread through this file
+// to see how session cookies work again
 export function setSessionCookie(
 	response: Response,
 	session: CookieSession,
